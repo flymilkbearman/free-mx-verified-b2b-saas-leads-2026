@@ -5,14 +5,14 @@
 > **0% Dead Domains · Live DNS MX Verified · Direct CSV Import Ready for Instantly, Smartlead, Lemlist, HubSpot, Clay & Google Sheets.**
 
 This repository contains:
-1. **`sample_25_verified_b2b_saas_leads_2026.csv`** — 25 real, funded US & UK B2B SaaS and AI companies verified live via DNS MX checks on `2026-12-13` (zero synthetic rows, zero parked domains).
+1. **`sample_25_verified_b2b_saas_leads_2026.csv`** — 25 US & UK B2B software/AI company domains with a live DNS MX record and verified contact email checked on `2026-12-13` (placeholder `555` phones & internal devsecops/noreply addresses scrubbed).
 2. **`verify_mx.py`** — Lightweight Python `dnspython` script to check any domain list for live MX records and tag mail providers (`Google Workspace`, `Microsoft 365`, `Proofpoint`, `Custom MX`) before you pay for enrichment or send cold emails.
 
 ---
 
-## Real Benchmark Data (268 Funded US & UK B2B SaaS / AI Companies)
+## Real Benchmark Data (268 US & UK B2B SaaS / AI Domains)
 
-Across 4 hubs (**San Francisco, New York, Austin, and London**), running async Python + live DNS MX checks cost **$0.0145** in cloud compute and revealed:
+Across 4 hubs (**San Francisco, New York, Austin, and London**), running async Python + live DNS MX checks cost **$0.0145** in cloud compute. Mail provider breakdown (sums to 100%):
 
 | Mail Provider | Count (of 268) | Share |
 | :--- | :---: | :---: |
@@ -20,7 +20,8 @@ Across 4 hubs (**San Francisco, New York, Austin, and London**), running async P
 | **Microsoft 365** | 11 | **4.1%** |
 | **Custom / Self-Hosted MX** | 11 | **4.1%** |
 | **Proofpoint** | 2 | **0.7%** |
-| **High Deliverability (Same-Domain MX)** | 243 | **90.7%** |
+
+*Additional deliverability note: **243 of the 268 domains (90.7%)** carried a same-domain MX-verified email address (`HIGH` deliverability tag).*
 
 ---
 
