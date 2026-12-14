@@ -29,10 +29,16 @@ Across 4 hubs (**San Francisco, New York, Austin, and London**), running async P
 
 | Option | What You Get | Price | Link |
 | :--- | :--- | :---: | :--- |
-| **Free 25-Lead Sample CSV** | 25 real MX-verified US/UK B2B SaaS leads (Gumroad download + updates) | **`$0+`** | [Download Free on Gumroad](https://flybear.gumroad.com/l/free-25-verified-b2b-saas-leads-2026) |
-| **Full 268-Lead Dataset (CSV)** | All 268 unique US (208) & UK (60) funded B2B SaaS/AI companies, MX-tagged | **`$19` one-time** | [Get 268 Leads Pack](https://flybear.gumroad.com/l/verified-b2b-saas-leads-2026) |
-| **Custom Industry + City API / MCP** | Pull unlimited MX-verified leads by keyword + city (`$0` on empty/bounced domains) | **`$1.90 / 1,000`** *(fits `$5/mo` free tier)* | [Run B2B Leads Finder on Apify](https://apify.com/flymilkbear/b2b-leads-finder-apollo-alternative) |
+| **Free 25-Lead Sample CSV** | 25 live MX-verified US/UK B2B SaaS leads (Gumroad `$0` download) | **`$0+`** | [Download Free on Gumroad](https://flybear.gumroad.com/l/free-25-verified-b2b-saas-leads-2026) |
+| **Full 257-Lead Clean Dataset (CSV)** | 257 scrubbed US & UK B2B SaaS/AI leads (0 `555` phones, 7-day refund guarantee) | **`$9`** *(code `LAUNCH9`, reg. `$19`)* | [Get 257 Leads Pack ($9)](https://flybear.gumroad.com/l/verified-b2b-saas-leads-2026/LAUNCH9) |
+| **Custom Industry + City API / MCP** | Pull unlimited MX-verified leads by keyword + city (`$0` on empty/bounced) | **`$1.90 / 1,000`** *(fits `$5/mo` free tier)* | [Run B2B Leads Finder on Apify](https://apify.com/flymilkbear/b2b-leads-finder-apollo-alternative) |
 | **0.3s Browser Live DNS MX Checker** | Test any domain in your browser with zero login + Claude/Cursor MCP setup | **Free** | [Open Live MX Checker](https://flymilkbear.com/mcp/) |
+
+### More Cost-Capped B2B & E-Commerce Actors by FlyMilkBear
+- **Shopify Store Analyzer (`$4.50/1K` · 35+ Apps, Pricing & MX Emails):** https://apify.com/flymilkbear/shopify-store-analyzer-apps-mx-emails
+- **UK Companies House Scraper (`$4.00/1K` · Active Directors & SIC, No API Key):** https://apify.com/flymilkbear/uk-companies-house-b2b-leads-mx-scraper
+- **German & DACH Impressum Scraper (`$3.90/1K` · CEO, HRB, VAT ID & MX):** https://apify.com/flymilkbear/german-dach-impressum-b2b-leads-scraper
+- **30s Video Walkthrough:** https://youtu.be/S9y-cReAFWE
 
 ---
 
